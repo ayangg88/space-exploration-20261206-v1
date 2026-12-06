@@ -1,0 +1,35 @@
+/* Starfall Survey — page chrome. The game itself draws everything on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(ellipse at 50% 40%, #0a1226 0%, #04060d 70%);
+}
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: calc(100vh - 34px);
+  display: block;
+  background: #04060d;
+  cursor: crosshair;
+  box-shadow: 0 0 60px rgba(64, 140, 255, 0.18), 0 0 0 1px rgba(120, 180, 255, 0.12);
+}
+#hint {
+  height: 34px;
+  line-height: 34px;
+  color: #7fa3c8;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  user-select: none;
+}
